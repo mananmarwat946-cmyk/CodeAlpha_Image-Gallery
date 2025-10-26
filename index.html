@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Responsive Image Gallery with Filters & Lightbox</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Image Gallery</h1>
+      <nav class="filters">
+        <button data-filter="all" class="active">All</button>
+        <button data-filter="nature">Nature</button>
+        <button data-filter="architecture">Architecture</button>
+        <button data-filter="people">People</button>
+      </nav>
+    </header>
+    <main>
+      <div class="gallery">
+        <!-- images with categories -->
+        <img
+          src="Images/nature.jpeg"
+          alt="Nature 1"
+          data-category="nature"
+          data-index="0"
+        />
+        <img
+          src="images/architecure.jpeg"
+          alt="Architecture 1"
+          data-category="architecture"
+          data-index="1"
+        />
+        <img
+          src="images/people.jpeg"
+          alt="People 1"
+          data-category="people"
+          data-index="2"
+        />
+        <img
+          src="images/nature1.jpeg"
+          alt="Nature 2"
+          data-category="nature"
+          data-index="3"
+        />
+        <img
+          src="images/architecure1.jpeg"
+          alt="Architecture 2"
+          data-category="architecture"
+          data-index="4"
+        />
+        <img
+          src="images/people1.jpeg"
+          alt="People 2"
+          data-category="people"
+          data-index="5"
+        />
+      </div>
+    </main>
+    <!-- Lightbox -->
+    <div class="lightbox" aria-hidden="true">
+      <button class="close" aria-label="Close">&times;</button>
+      <button class="prev" aria-label="Previous">&#8249;</button>
+      <img src="" alt="" />
+      <button class="next" aria-label="Next">&#8250;</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
